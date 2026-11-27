@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #0f766e);
+  color: #f8fafc;
+  padding: 20px;
+}
+
+.tarjeta {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 36px 28px;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.etiqueta {
+  background: rgba(45, 212, 191, 0.15);
+  color: #2dd4bf;
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.1rem;
+  margin: 14px 0 10px;
+  letter-spacing: -0.5px;
+}
+
+p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.enlaces {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.boton {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 12px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.boton:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.github { background: #24292e; border: 1px solid #444d56; }
+.whatsapp { background: #16a34a; }
+.correo { background: #2563eb; }
+
+#trabajos-practicos {
+  text-align: left;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding-top: 20px;
+}
+
+#trabajos-practicos h2 {
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+  color: #2dd4bf;
+}
+
+.lista-tp {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-tp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  color: #f8fafc;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 11px 14px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.item-tp:hover {
+  background: rgba(45, 212, 191, 0.16);
+  transform: translateX(3px);
+}
+
+.item-tp small {
+  color: #2dd4bf;
+  font-weight: 600;
+}

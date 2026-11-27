@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Colorido - Tiago Pablo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="paginaweb.css">
+    <style>
+        /* Estilos adicionales para que los links se vean bien dentro de la tarjeta */
+        .tarjeta-colorida a { 
+            text-decoration: none; 
+            color: #2f3542; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100%
+            
+        }
+        .tarjeta-colorida h3 { 
+            font-family: 'Fredoka', sans-serif; 
+            margin-top: 0; 
+            font-size: 1.4rem; 
+            color: #ff4757; 
+            margin-bottom: 5px;
+        }
+        .tarjeta-colorida p { 
+            margin: 0; 
+            font-size: 1rem; 
+            color: #333; 
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor">
+        <header class="tarjeta-vidrio encabezado">
+            <h1>Tiago Pablo</h1>
+            <p>Desarrollador Web & Programador</p>
+        </header>
+
+        <!-- Sección de Trabajos Prácticos -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Mis Trabajos Prácticos</h2>
+            <div class="grid-trabajos">
+                <div class="tarjeta-vidrio tarjeta-colorida">
+                    <a href="trabajo_1.html">
+                        <h3>📝 Trabajo 1</h3>
+                        <p>Tarjetas Básicas</p>
+                    </a>
+                </div>
+                <div class="tarjeta-vidrio tarjeta-colorida">
+                    <a href="trabajo_2.html">
+                        <h3>⚛️ Trabajo 2</h3>
+                        <p>Nav React</p>
+                    </a>
+                </div>
+                <div class="tarjeta-vidrio tarjeta-colorida">
+                    <a href="trabajo_3.html">
+                        <h3>🛍️ Trabajo 3</h3>
+                        <p>Productos</p>
+                    </a>
+                </div>
+                <div class="tarjeta-vidrio tarjeta-colorida">
+                    <a href="trabajo_4.html">
+                        <h3>📐 Trabajo 4</h3>
+                        <p>Grid Layout</p>
+                    </a>
+                </div>
+                <div class="tarjeta-vidrio tarjeta-colorida">
+                    <a href="trabajo_5.html">
+                        <h3>👗 Trabajo 5</h3>
+                        <p>Fashion</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contactos -->
+        <section class="seccion">
+            <h2 class="titulo-seccion">Mis Contactos</h2>
+            <div class="grid-contacto">
+                <a href="mailto:tiagopablo789@gmail.com" class="tarjeta-vidrio boton-contacto">
+                    <span class="icono">💌</span>
+                    <strong>Correo Electrónico</strong>
+                    <span>tiagopablo789@gmail.com</span>
+                </a>
+                
+                <a href="https://github.com/tiagopablo789-rgb/D.W-" target="_blank" class="tarjeta-vidrio boton-contacto">
+                    <span class="icono">🚀</span>
+                    <strong>Mi GitHub</strong>
+                    <span>Repositorio D.W-</span>
+                </a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

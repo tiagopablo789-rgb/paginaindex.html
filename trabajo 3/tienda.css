@@ -1,0 +1,124 @@
+/* Estilos base */
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Contenedor principal (Fondo crema) */
+.contenedor-principal {
+    background-color: #e8e3d3;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Título */
+.titulo-seccion {
+    text-align: center;
+    color: #333333;
+    font-size: 24px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* Grilla de 4 columnas */
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Estructura común de las tarjetas */
+.tarjeta {
+    border-radius: 12px;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.contenedor-imagen {
+    background-color: #ffffff;
+    width: 140px;
+    height: 140px;
+    margin-bottom: 20px;
+    /* Esto simula los recuadros blancos donde van las fotos de los productos */
+}
+
+.tarjeta h3 {
+    margin: 0 0 10px 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.precio {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+}
+
+.descripcion {
+    font-size: 13px;
+    line-height: 1.4;
+    flex-grow: 1; /* Permite que el botón siempre quede abajo */
+    margin-bottom: 20px;
+}
+
+/* Botones genéricos */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* --- Colores específicos de cada tarjeta --- */
+
+/* Tarjeta 1 (Verde agua) */
+.tarjeta-verde {
+    background-color: #5db4ac;
+}
+.btn-verde {
+    background-color: #27726d;
+}
+
+/* Tarjeta 2 (Azul oscuro) */
+.tarjeta-azul {
+    background-color: #1a253a;
+}
+.btn-azul {
+    background-color: #2d4571;
+}
+
+/* Tarjeta 3 (Gris casi negro) */
+.tarjeta-negra {
+    background-color: #1c1c1c;
+}
+.btn-negra {
+    background-color: #383838;
+}
+
+/* Tarjeta 4 (Azul grisáceo) */
+.tarjeta-gris {
+    background-color: #31465d;
+}
+.btn-gris {
+    background-color: #1f2d3d;
+}
